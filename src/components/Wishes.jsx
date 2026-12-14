@@ -9,7 +9,7 @@ import './Wishes.css'
     TELEGRAM_CHAT_ID
   (funksiya: netlify/functions/send-wish.mjs)
 */
-const ENDPOINT = '/.netlify/functions/send-wish'
+const ENDPOINT = '../../.netlify/functions/send-wish'
 
 /* Scroll ga kelganda bir marta animatsiya ishga tushadi */
 function useReveal() {
